@@ -696,7 +696,8 @@ cmd(char *line)
 	char astr[SIOCTL_NAMEMAX], vstr[SIOCTL_NAMEMAX];
 	int aunit, vunit;
 	unsigned npar = 0, nent = 0;
-	int comma, mode;
+	unsigned int mode;
+	int comma;
 	float val;
 
 	pos = strrchr(line, '/');
