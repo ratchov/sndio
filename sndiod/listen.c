@@ -76,7 +76,8 @@ listen_close(struct listen *f)
 int
 listen_new_un(unsigned int unit)
 {
-	int len, sock;
+	size_t len;
+	int sock;
 	struct sockaddr_un sockname;
 	struct listen *f;
 	struct stat sb;
