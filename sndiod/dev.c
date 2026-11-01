@@ -41,7 +41,6 @@ void dev_mix_adjvol(struct dev *);
 void dev_sub_bcopy(struct dev *, struct slot *);
 
 void dev_onmove(struct dev *, int);
-void dev_master(struct dev *, unsigned int);
 void dev_cycle(struct dev *);
 int dev_allocbufs(struct dev *);
 void dev_freebufs(struct dev *);
@@ -49,9 +48,7 @@ int dev_ref(struct dev *);
 void dev_unref(struct dev *);
 int dev_init(struct dev *);
 void dev_done(struct dev *);
-struct dev *dev_bynum(int);
 void dev_del(struct dev *);
-unsigned int dev_roundof(struct dev *, unsigned int);
 void dev_wakeup(struct dev *);
 
 void slot_del(struct slot *);
