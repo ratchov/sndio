@@ -562,7 +562,7 @@ main(int argc, char **argv)
 	for (i = 0; i < MIDITHRU_NMAX; i++) {
 		char name[CTL_NAMEMAX];
 
-		snprintf(name, sizeof(name), "default-%d", i);
+		xsnprintf(name, sizeof(name), "default-%d", i);
 		midithru_new(name);
 	}
 

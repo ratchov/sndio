@@ -403,7 +403,7 @@ opt_setalt(struct opt *o, struct dev *d)
 	char buf[128];
 
 	for (a = o->alt_list; a != NULL; a = a->next) {
-		n += snprintf(buf + n, n >= sizeof(buf) ? 0 : sizeof(buf) - n,
+		n += xsnprintf(buf + n, n >= sizeof(buf) ? 0 : sizeof(buf) - n,
 		    "%s%s", a->dev->path, (a->next != NULL) ? ", " : "");
 	}
 	logx(2, "%s: alt -> %s", o->name, buf);

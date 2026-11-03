@@ -743,12 +743,12 @@ sock_hello(struct sock *f)
 	 */
 	if (type & AMSG_TYPE_MAGIC) {
 		type = type & ~AMSG_TYPE_MAGIC;
-		snprintf(name, sizeof(name), "%s%s",
+		xsnprintf(name, sizeof(name), "%s%s",
 		    type == AMSG_TYPE_MIDITHRU ? "default-" : "",
 		    p->opt);
 	} else {
 		type = type >> 4;
-		snprintf(name, sizeof(name), "%s%d",
+		xsnprintf(name, sizeof(name), "%s%d",
 		    type == AMSG_TYPE_MIDITHRU ? "default-" : "",
 		    type & 0xf);
 	}
